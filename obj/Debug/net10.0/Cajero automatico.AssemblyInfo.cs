@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Cajero automatico")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d7313a7272421a38ef5f0413eafd44516a969977")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81c93f43e3bcad35329fb8b91b4361451a05e5d6")]
 [assembly: System.Reflection.AssemblyProductAttribute("Cajero automatico")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Cajero automatico")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
