@@ -1,0 +1,15 @@
+C:\fundamentos de algoritmos\c#\Cajero automatico\bin\Debug\net10.0\Cajero automatico.exe
+C:\fundamentos de algoritmos\c#\Cajero automatico\bin\Debug\net10.0\Cajero automatico.deps.json
+C:\fundamentos de algoritmos\c#\Cajero automatico\bin\Debug\net10.0\Cajero automatico.runtimeconfig.json
+C:\fundamentos de algoritmos\c#\Cajero automatico\bin\Debug\net10.0\Cajero automatico.dll
+C:\fundamentos de algoritmos\c#\Cajero automatico\bin\Debug\net10.0\Cajero automatico.pdb
+C:\fundamentos de algoritmos\c#\Cajero automatico\obj\Debug\net10.0\Cajero automatico.GeneratedMSBuildEditorConfig.editorconfig
+C:\fundamentos de algoritmos\c#\Cajero automatico\obj\Debug\net10.0\Cajero automatico.AssemblyInfoInputs.cache
+C:\fundamentos de algoritmos\c#\Cajero automatico\obj\Debug\net10.0\Cajero automatico.AssemblyInfo.cs
+C:\fundamentos de algoritmos\c#\Cajero automatico\obj\Debug\net10.0\Cajero automatico.csproj.CoreCompileInputs.cache
+C:\fundamentos de algoritmos\c#\Cajero automatico\obj\Debug\net10.0\Cajero automatico.sourcelink.json
+C:\fundamentos de algoritmos\c#\Cajero automatico\obj\Debug\net10.0\Cajero automatico.dll
+C:\fundamentos de algoritmos\c#\Cajero automatico\obj\Debug\net10.0\refint\Cajero automatico.dll
+C:\fundamentos de algoritmos\c#\Cajero automatico\obj\Debug\net10.0\Cajero automatico.pdb
+C:\fundamentos de algoritmos\c#\Cajero automatico\obj\Debug\net10.0\Cajero automatico.genruntimeconfig.cache
+C:\fundamentos de algoritmos\c#\Cajero automatico\obj\Debug\net10.0\ref\Cajero automatico.dll
